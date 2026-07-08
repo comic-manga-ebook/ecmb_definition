@@ -44,7 +44,7 @@ myfile.ecmb
             ˪ page2.jpeg
 ```
 ### Allowed image-types:
-jpeg, jpg, png, webp - I would recommend to use webp
+jpeg, jpg, png, webp - I would recommend to use webp 
 
 ### Organize the content
 If you want to use chapters (and subchapters) in navigation you have to organize the images in folders, coz a chapter points to a folder. You can add images directly to the root as well for example the introduction, table of contents, spacer-images between the chapters, … 
